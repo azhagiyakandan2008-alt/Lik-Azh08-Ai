@@ -1,0 +1,32 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    string input;
+
+    cout << "🤖 Lik-Azh08 AI (C++ Version)\n";
+
+    while (true) {
+        cout << "\nYou: ";
+        getline(cin, input);
+
+        if (input == "exit") {
+            cout << "AI: Bye 👋" << endl;
+            break;
+        }
+        else if (input.find("hi") != string::npos) {
+            cout << "AI: Hello 👋 I am Lik-Azh08 AI" << endl;
+        }
+        else if (input.find("name") != string::npos) {
+            cout << "AI: My name is Lik-Azh08 AI 🤖" << endl;
+        }
+        else if (input.find("joke") != string::npos) {
+            cout << "AI: Why did the coder quit? Because he didn't get arrays 😂" << endl;
+        }
+        else {
+            cout << "AI: I'm still learning 🤖" << endl;
+        }
+    }
+
+    return 0;
+}
